@@ -1,0 +1,27 @@
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.sidebar {
+    background-color: bisque;
+    flex-grow: 1;
+    flex-shrink: 1;
+    flex-basis: 50%;
+    padding: 20px;
+    margin-right: 20px;
+}
+
+.main {
+    background-color: honeydew;
+    flex: 1 0;
+    padding: 20px;
+    flex-basis: 50%;
+}
+
+.sidebar-main-wrapper {
+    display: flex;
+    max-width: 600px;
+    margin: auto;
+}
